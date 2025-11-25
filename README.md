@@ -27,3 +27,5 @@ installed packages:
 - cryptography
 - uvicorn
 - pydantic
+
+NOTE: a little reminder for future python projects use the command ->"pip install -r requirements.txt" to list the packages and manage the versions or look for Poetry in python that is like npm in js
