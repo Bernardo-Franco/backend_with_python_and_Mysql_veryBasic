@@ -1,0 +1,26 @@
+### Python ###
+# Entorno virtual
+venv/
+
+# Archivos de caché generados por python
+__pycache__/
+*.pyc
+
+### Archivos de Configuración local y Secretos ###
+.env
+
+### macOS ###
+
+.DS_Store
+
+### Windows ###
+Thumbs.db
+
+### IDEs (opcional, si usas VS code u otro) ###
+.vscode/
+
+### Build / Testing ###
+# Carpetas generadas por herramientas de empaquetado o tests
+dist/
+build/
+.pytest_cache/
